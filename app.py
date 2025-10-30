@@ -110,5 +110,8 @@ def home():
     <p>Or use POST /detect with 'image' file in form-data</p>
     '''
 
+# Untuk Vercel serverless
+handler = app
+
 if __name__ == '__main__':
 	app.run(debug=True)

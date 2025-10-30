@@ -1,0 +1,6 @@
+Flask==3.0.0
+nudenet==3.4.2
+opencv-python-headless==4.8.1.78
+numpy==1.26.2
+requests==2.31.0
+Werkzeug==3.0.1
